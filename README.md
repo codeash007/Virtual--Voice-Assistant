@@ -1,56 +1,42 @@
-Ash - Your Virtual Assistant 🌟
-A virtual assistant that simplifies your daily tasks with voice commands. With a clean and interactive UI, Ash can perform tasks such as opening websites, checking time and date, and more.
+# Ash — Virtual Voice Assistant
 
-Features ✨
-Voice Interaction: Communicate with Ash using voice commands.
-Task Automation: Automates daily tasks such as opening YouTube, Google, and social media platforms.
-Time and Date Check: Get the current time and date instantly.
-Dynamic Responses: Ash responds in a human-like manner with voice output.
-Technologies Used 🛠️
-HTML5: For structuring the content.
-CSS3: For creating the styling and design.
-JavaScript: For adding interactivity and voice recognition.
-Web Speech API: For speech recognition and text-to-speech functionality.
-Google Fonts: To enhance the design aesthetics.
-Getting Started 🚀
-Follow these steps to set up and run the project:
+A browser-based voice assistant project that uses JavaScript and the Web Speech API for speech recognition, spoken responses, and simple browser actions.
 
-Clone the Repository:
-bash
-Copy
-Edit
-git clone https://github.com/codeash007/virtual-assistant.git
-cd virtual-assistant
-Add Required Files:
-Ensure the following files are in the same directory:
+## Repository Status
 
-index.html
-style.css
-script.js
-logo.jpg
-logo.mp4
-mic.svg
-voice.gif
-Open the Project:
-Open the index.html file in your browser.
+The runnable source is currently distributed inside [`Virtual- Voice Assistant.zip`](Virtual-%20Voice%20Assistant.zip). The repository does not expose the source files individually, so extract the archive before inspecting or running the project.
 
-How to Use 🗣️
-Click the "Click here for talk to me" button to activate the voice assistant.
-Speak any of the supported commands, such as:
-"Hello" or "Hey" → Ash will greet you.
-"Who are you?" → Learn more about Ash.
-"Open YouTube/Google/Facebook/Instagram" → Opens the respective website.
-"Time" or "Date" → Get the current time or date.
-Customization 🎨
-Add More Commands:
-Extend the takeCommand() function in script.js to handle additional tasks.
-Update UI Design:
-Modify style.css to change the appearance.
-Contributing 🤝
-Contributions are welcome! If you have ideas to improve Ash, feel free to:
+## Archive Contents
 
-Fork the repository.
-Create a new branch (git checkout -b feature-name).
-Commit your changes (git commit -m "Add feature").
-Push to the branch (git push origin feature-name).
-Open a Pull Request.
+The archive contains a nested project directory with files including:
+
+- `index.html`
+- `style.css`
+- `script.js`
+- `logo.mp4`
+- `mic.svg`
+- `voice.gif`
+
+The original README mentioned `logo.jpg`, but that file is not present in the public archive and should not be treated as a required asset.
+
+## Local Setup
+
+```bash
+git clone https://github.com/codeash007/Virtual--Voice-Assistant.git
+cd Virtual--Voice-Assistant
+unzip "Virtual- Voice Assistant.zip"
+```
+
+Open the extracted `index.html` in a modern browser, or serve the extracted folder over HTTP. Allow microphone access when prompted.
+
+## Example Commands
+
+The assistant is designed for commands such as greetings, identity questions, opening YouTube/Google/social sites, and reporting the current time or date. Browser popup blocking, microphone permissions, speech-recognition support, and custom protocol handlers can affect behavior.
+
+## Live Demo
+
+No verified live deployment is currently available. The repository link is the source/archive link, not a hosted application.
+
+## Author
+
+Created by [Ashish Dubey](https://github.com/codeash007).
