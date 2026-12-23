@@ -40,3 +40,7 @@ No verified live deployment is currently available. The repository link is the s
 ## Author
 
 Created by [Ashish Dubey](https://github.com/codeash007).
+
+## Repository status
+
+See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the archive scope and current verification status.
